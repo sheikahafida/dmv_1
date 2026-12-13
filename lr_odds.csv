@@ -1,0 +1,20 @@
+term,koefisien,odds_ratio
+num__age,2.0343309112876784,7.647133802454672
+num__avg_glucose_level,0.2238300599026842,1.2508584303617867
+num__bmi,0.0,1.0
+cat__gender_Female,0.0,1.0
+cat__gender_Male,-0.07561678155360925,0.9271714476892792
+cat__gender_Other,0.0,1.0
+cat__ever_married_Yes,-0.1477173003462813,0.8626749583852003
+cat__work_type_Govt_job,-0.10912979058303068,0.8966140378871792
+cat__work_type_Never_worked,0.0,1.0
+cat__work_type_Private,0.0,1.0
+cat__work_type_Self-employed,-0.3448992044231451,0.7082917425446593
+cat__work_type_children,0.0,1.0
+cat__Residence_type_Urban,0.09793509605319796,1.1028912007936558
+cat__smoking_status_Unknown,-0.16675625596923208,0.8464058925801794
+cat__smoking_status_formerly smoked,0.0,1.0
+cat__smoking_status_never smoked,-0.34097520523236463,0.7110765389653881
+cat__smoking_status_smokes,0.06646354015726096,1.0687219979288518
+bin__hypertension,0.4396571595923031,1.5521749789773305
+bin__heart_disease,0.0,1.0

@@ -1,0 +1,31 @@
+{
+ "created_utc": "2026-12-13T10:04:28+00:00",
+ "python": "3.13.18",
+ "sklearn": "1.6.1",
+ "rows_raw": 5110,
+ "rows_clean": 5110,
+ "duplicate_rows": 0,
+ "duplicate_ids": 0,
+ "missing": {
+  "gender": 0,
+  "age": 0,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "ever_married": 0,
+  "work_type": 0,
+  "Residence_type": 0,
+  "avg_glucose_level": 0,
+  "bmi": 201,
+  "smoking_status": 0,
+  "stroke": 0
+ },
+ "train_rows": 4088,
+ "test_rows": 1022,
+ "train_stroke": 199,
+ "test_stroke": 50,
+ "friedman": {
+  "chi2": 47.74400000000003,
+  "p_value": 1.0671681056290228e-09
+ },
+ "final_model": "RF"
+}
